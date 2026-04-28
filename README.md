@@ -60,6 +60,7 @@ cd backend
 npm install
 npm run prisma:generate
 npm run prisma:migrate
+npm run seed
 cd ..\frontend
 npm install
 ```
@@ -133,9 +134,22 @@ npm run prisma:generate
 # Use migrate for normal migration workflow.
 # If migrate fails locally with P3006, use db push as a local fallback.
 npm run prisma:migrate
+# Populate the database with starter data.
+npm run seed
 # npx prisma db push --skip-generate
 npm run start:dev
 ```
+
+### Seed Data
+
+After the database is running and migrations are applied, seed the starter dataset from the backend folder:
+
+```powershell
+cd backend
+npm run seed
+```
+
+This loads the initial admin user and starter accounting data used for development.
 
 If Next.js reports a stale `.next` cache or `readlink` error, stop the frontend server and run:
 

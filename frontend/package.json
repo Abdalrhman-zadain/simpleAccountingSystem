@@ -3,9 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "powershell -ExecutionPolicy Bypass -File ./scripts/next-run.ps1 dev",
-    "build": "powershell -ExecutionPolicy Bypass -File ./scripts/next-run.ps1 build",
-    "start": "powershell -ExecutionPolicy Bypass -File ./scripts/next-run.ps1 start",
+    "dev": "bash ./scripts/next-run.sh dev",
+    "build": "bash ./scripts/next-run.sh build",
+    "start": "bash ./scripts/next-run.sh start",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
