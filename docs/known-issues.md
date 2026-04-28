@@ -106,35 +106,6 @@ What this means for future edits:
 - preserve Arabic/English translation coverage when adding inventory statuses, movement labels, warehouse terminology, and costing method names.
 - document inventory policy behavior (`/inventory/policy` plus `INVENTORY_COSTING_METHOD` fallback) and policy toggles (`INVENTORY_PREVENT_NEGATIVE_STOCK`, `INVENTORY_ACCOUNTING_ENABLED`) whenever behavior changes.
 
-## Phase 6 Payroll Status
-
-Current status:
-
-- Phase 6 Payroll is implemented for employee masters, payroll groups, component setup, employee/group component assignment, payroll rules, payroll periods, payslip generation/editing, payroll period posting/reversal, posted-payslip adjustment, salary payment allocation/settlement/reversal through Bank & Cash, and summary inquiry.
-- Formula-based payroll calculations are implemented with a constrained arithmetic evaluator using payroll variables such as `amount`, `base`, `percentage`, `quantity`, `grossPay`, `totalDeductions`, `employerContributions`, and `netPay`.
-- Installment-based deductions are represented on component assignments through tracked installment amounts and outstanding balances.
-- The `/payroll` frontend exposes group setup, rule setup, employee/component assignment, period processing, payslip adjustment, batch payment allocation capture, payment posting/cancellation/reversal, period reversal, and summary inquiry.
-
-What this means for future edits:
-
-- keep future payroll code inside dedicated Phase 6 ownership roots rather than mixing payroll behavior into purchases, sales, bank/cash, or Phase 1 accounting modules.
-- preserve Arabic/English translation coverage when adding payroll components, employee/payment terminology, payslip labels, statuses, and reporting filters.
-- treat future payroll extensions as refinements to this implemented module rather than as unimplemented Phase 6 basics.
-
-## Phase 7 Fixed Assets Status
-
-Current status:
-
-- Phase 7 Fixed Assets is implemented for category setup, fixed-asset register maintenance/editing, acquisition capture/posting/reversal, depreciation run capture/posting/reversal, disposal capture/posting/reversal, transfer capture/posting/reversal, asset-level depreciation schedule/history inquiry, and summary inquiry.
-- Asset categories store default depreciation assumptions and posting-account references used to seed fixed-asset masters and lifecycle documents.
-- The `/fixed-assets` frontend exposes category setup, asset register, asset editing/deactivation, acquisition, depreciation, disposal, transfer, audit history, and summary workflows with Arabic/English translation coverage.
-
-What this means for future edits:
-
-- keep future fixed-asset code inside dedicated Phase 7 ownership roots rather than mixing asset lifecycle behavior into purchases, inventory, bank/cash, or Phase 1 accounting modules.
-- preserve Arabic/English translation coverage when adding fixed-asset statuses, depreciation methods, disposal terminology, document labels, and reporting filters.
-- treat future fixed-asset extensions as refinements to this implemented module rather than as unimplemented Phase 7 basics.
-
 ## Phase 8 Reporting Status
 
 Current status:

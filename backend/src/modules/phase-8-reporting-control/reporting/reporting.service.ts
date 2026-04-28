@@ -457,11 +457,6 @@ export class ReportingService {
               inventoryGoodsReceipt: { select: { id: true, reference: true } },
               inventoryGoodsIssue: { select: { id: true, reference: true } },
               inventoryAdjustment: { select: { id: true, reference: true } },
-              payrollPeriod: { select: { id: true, reference: true } },
-              payrollAdjustment: { select: { id: true, reference: true } },
-              fixedAssetAcquisition: { select: { id: true, reference: true } },
-              fixedAssetDepreciationRun: { select: { id: true, reference: true } },
-              fixedAssetDisposal: { select: { id: true, reference: true } },
             },
           },
         },
@@ -1043,11 +1038,6 @@ export class ReportingService {
       { key: "inventoryGoodsReceipt", label: "Inventory Goods Receipt", path: "/inventory" },
       { key: "inventoryGoodsIssue", label: "Inventory Goods Issue", path: "/inventory" },
       { key: "inventoryAdjustment", label: "Inventory Adjustment", path: "/inventory" },
-      { key: "payrollPeriod", label: "Payroll Period", path: "/payroll" },
-      { key: "payrollAdjustment", label: "Payroll Adjustment", path: "/payroll" },
-      { key: "fixedAssetAcquisition", label: "Fixed Asset Acquisition", path: "/fixed-assets" },
-      { key: "fixedAssetDepreciationRun", label: "Fixed Asset Depreciation", path: "/fixed-assets" },
-      { key: "fixedAssetDisposal", label: "Fixed Asset Disposal", path: "/fixed-assets" },
     ];
 
     for (const candidate of candidates) {
@@ -1856,7 +1846,7 @@ ET`;
       {
         code: "SENSITIVE_FINANCIAL_EVENTS",
         description: "Delete or reverse actions on financial entities.",
-        count: entries.filter((entry) => (entry.action === "DELETE" || entry.action === "REVERSE") && ["JournalEntry", "SalesInvoice", "PurchaseInvoice", "BankCashTransaction", "PayrollPeriod", "FixedAssetDisposal"].includes(entry.entity)).length,
+        count: entries.filter((entry) => (entry.action === "DELETE" || entry.action === "REVERSE") && ["JournalEntry", "SalesInvoice", "PurchaseInvoice", "BankCashTransaction"].includes(entry.entity)).length,
       },
     ];
 

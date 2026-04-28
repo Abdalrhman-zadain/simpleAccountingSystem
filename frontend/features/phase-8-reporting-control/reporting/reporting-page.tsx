@@ -1377,13 +1377,6 @@ function getAuditSourcePath(entry: ReportingActivityEntry) {
     case "InventoryGoodsIssue":
     case "InventoryAdjustment":
       return `/inventory?sourceId=${encodeURIComponent(entityId)}`;
-    case "PayrollPeriod":
-    case "PayrollAdjustment":
-      return `/payroll?sourceId=${encodeURIComponent(entityId)}`;
-    case "FixedAssetAcquisition":
-    case "FixedAssetDepreciationRun":
-    case "FixedAssetDisposal":
-      return `/fixed-assets?sourceId=${encodeURIComponent(entityId)}`;
     default:
       return null;
   }

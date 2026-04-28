@@ -580,8 +580,8 @@ async function main() {
       amount: 900,
       bankCashAccountId: islamicBankRegister.id,
       counterAccountId: salariesExpense.id,
-      counterpartyName: 'Payroll Batch',
-      description: 'Draft salaries payment',
+      counterpartyName: 'Salary Batch',
+      description: 'Draft salary settlement',
     },
   });
 

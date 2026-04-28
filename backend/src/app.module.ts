@@ -8,8 +8,6 @@ import { BankCashTransactionsModule } from './modules/phase-2-bank-cash-manageme
 import { SalesReceivablesModule } from './modules/phase-3-sales-receivables/sales-receivables.module';
 import { PurchasesModule } from './modules/phase-4-procure-to-pay/purchases/purchases.module';
 import { InventoryModule } from './modules/phase-5-inventory-management/inventory/inventory.module';
-import { PayrollModule } from './modules/phase-6-payroll-management/payroll/payroll.module';
-import { FixedAssetsModule } from './modules/phase-7-fixed-assets-management/fixed-assets/fixed-assets.module';
 import { ReportingModule } from './modules/phase-8-reporting-control/reporting/reporting.module';
 import { AuthModule } from './modules/platform/auth/auth.module';
 
@@ -23,8 +21,6 @@ import { AuthModule } from './modules/platform/auth/auth.module';
     SalesReceivablesModule,
     PurchasesModule,
     InventoryModule,
-    PayrollModule,
-    FixedAssetsModule,
     ReportingModule,
     AuthModule,
   ],
